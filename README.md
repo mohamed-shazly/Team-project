@@ -3,12 +3,10 @@
 A multi-vendor e-commerce platform where independent sellers list handmade products, and buyers browse, purchase, and review items.
 
 ## Team Members
-* Youssef Ahmed
 * Mohamed Shazly
 * Mahmoud Ashraf
 * Tarek Mohamed
 * Mohamed Hamdy
-* Mohammed Abdul Jabbar
 * Marawan Salah
 * Atta Mahran
 * Basem Sayad
