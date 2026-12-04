@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Handmade Hub | Unique things, made by hand</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html"><span class="logo-mark">✿</span> Handmade<span>Hub</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Shop</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="text-btn" id="loginOpen">Login</button>
+      <button class="cart-button" id="cartOpen">Cart <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">MADE WITH CARE · MADE TO LAST</p>
+        <h1>Find something<br><em>beautifully</em> handmade.</h1>
+        <p class="hero-description">Discover thoughtful crafts, unique gifts, and one-of-a-kind pieces made by independent creators.</p>
+        <a class="primary-btn" href="#products">Explore the collection <span>→</span></a>
+        <div class="hero-note"><span>✦</span> Support small makers and local creativity</div>
+      </div>
+      <div class="hero-art">
+        <div class="art-card art-card-main">
+          <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=900&q=85" alt="Handmade pottery and crafts">
+        </div>
+        <div class="art-tag">Small batch<br><strong>Big heart ♡</strong></div>
+        <div class="art-dot"></div>
+      </div>
+    </section>
+
+    <section class="category-strip">
+      <div><span>01</span><strong>Handmade jewelry</strong></div>
+      <div><span>02</span><strong>Home & decor</strong></div>
+      <div><span>03</span><strong>Art & stationery</strong></div>
+      <div><span>04</span><strong>Gifts & accessories</strong></div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE MAKER'S MARKET</p>
+          <h2>Made by hand, <em>picked by you.</em></h2>
+        </div>
+        <p class="section-side-note">A little something special<br>for every kind of person.</p>
+      </div>
+
+      <div class="shop-controls">
+        <input type="search" id="searchInput" placeholder="Search handmade products..." aria-label="Search products">
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="All">All categories</option>
+          <option value="Jewelry">Jewelry</option>
+          <option value="Home Decor">Home Decor</option>
+          <option value="Art">Art</option>
+          <option value="Accessories">Accessories</option>
+        </select>
+        <select id="sortFilter" aria-label="Sort products">
+          <option value="default">Sort: Featured</option>
+          <option value="low">Price: Low to high</option>
+          <option value="high">Price: High to low</option>
+        </select>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state hidden" id="emptyState">No products found. Try another search.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-symbol">✳</div>
+      <div>
+        <p class="eyebrow">OUR LITTLE CORNER</p>
+        <h2>Creativity deserves<br>a <em>place to shine.</em></h2>
+      </div>
+      <p>Handmade Hub brings independent makers and curious shoppers together. Every piece has a story, and every purchase helps a maker keep creating.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#home"><span class="logo-mark">✿</span> Handmade<span>Hub</span></a>
+    <p>Made with care. Shared with love. © 2026 Handmade Hub.</p>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay hidden" id="cartOverlay">
+    <aside class="drawer">
+      <div class="drawer-heading"><h2>Your cart</h2><button class="close-btn" data-close="cartOverlay">×</button></div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="total-line"><span>Total</span><strong id="cartTotal">EGP 0.00</strong></div>
+        <button class="primary-btn full-btn" id="checkoutBtn">Place demo order</button>
+        <small>Demo checkout only — no real payment is processed.</small>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Login / register modal -->
+  <div class="overlay hidden" id="authOverlay">
+    <div class="modal">
+      <button class="close-btn modal-close" data-close="authOverlay">×</button>
+      <p class="eyebrow">WELCOME TO HANDMADE HUB</p>
+      <h2 id="authTitle">Welcome back</h2>
+      <form id="authForm">
+        <label id="nameLabel" class="hidden">Full name<input id="authName" type="text" placeholder="Your name"></label>
+        <label>Email address<input id="authEmail" type="email" placeholder="you@example.com" required></label>
+        <label>Password<input id="authPassword" type="password" placeholder="At least 4 characters" minlength="4" required></label>
+        <button class="primary-btn full-btn" id="authSubmit" type="submit">Login</button>
+      </form>
+      <p class="switch-auth" id="authSwitch">New here? <button id="switchAuthBtn">Create an account</button></p>
+      <p class="form-message" id="authMessage"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
